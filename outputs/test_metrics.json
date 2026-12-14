@@ -1,0 +1,7 @@
+{
+  "sign_accuracy": 0.8218527315914489,
+  "occlusion_precision": 0.997045101088647,
+  "occlusion_recall": 0.9996881334788711,
+  "occlusion_f1": 0.9983648680214903,
+  "loss": 0.606557364239168
+}
